@@ -8,7 +8,7 @@ import org.springframework.web.servlet.view.InternalResourceViewResolver;
 
 @Configuration
 @EnableWebMvc
-@ComponentScan(basePackages = "ra.session04_ex01.controller")
+@ComponentScan(basePackages = "ra.session04_ex01")
 public class AppConfig {
     //cấu hình resolver
     @Bean
